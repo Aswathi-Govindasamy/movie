@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.card-hover {
+  @apply transition-all duration-200 hover:shadow-xl hover:-translate-y-1;
+}
